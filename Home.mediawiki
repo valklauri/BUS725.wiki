@@ -1,9 +1,10 @@
 Table of contents
 
-***
+* Background 
 * Project Charter
 * Software Project Management Plan (SPMP)
 * Software Requirements Specification (SRS)
 * Architecture and Design
 * System Documentation
 * User Guide
+* Legal Compliance 
