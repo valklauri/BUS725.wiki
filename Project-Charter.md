@@ -15,4 +15,6 @@ App project was conceived to accomplish the following project objectives:
 ## Who the main stakeholders are
 ## Risks identified
 ## Benefits of the project
+Understanding how accurate is a model in predicting this correspondence of tweets to each of the three politicians accounts, will ease politicians PRs workload, avoid potential legal litigations and fake tweets propagation among large virtual communities composed by users of this social network.  This app and its prediction model outcome can provide insight into how information spreads through large user communities and also has applications in politics,  marketing and public relationships, as lately has been observed.
+
 ## General overview of the budget
