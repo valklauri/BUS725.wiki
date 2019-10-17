@@ -1,0 +1,1 @@
+Disclaimer: Since the project is very small and short, some project charter components like project budget, key stakeholders and risks were omitted.
