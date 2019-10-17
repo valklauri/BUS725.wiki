@@ -6,8 +6,8 @@ Disclaimer: Since the project is very small and short, some project charter comp
 We can justify it in the way that if you're a PR agency and you're working on some famous or important person’s twitter account, you want posts to be of consistent style if done by several people. Our app helps with that we could import as many accounts as we want, in our case, it is just proof of concept.
 
 
-* Objectives and constraints of the project
-* Who the main stakeholders are
-* Risks identified
-* Benefits of the project
-* General overview of the budget
+## Objectives and constraints of the project
+## Who the main stakeholders are
+## Risks identified
+## Benefits of the project
+## General overview of the budget
