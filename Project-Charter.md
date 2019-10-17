@@ -17,8 +17,11 @@ App project was conceived to accomplish the following project objectives:
 Risks are identified in three domains: 
 - Delivery 
 1. Delay on project start due to  not having all required raw data available
+2. Delay on recruiting  project team, in particular  on Data collection and initial processing capability (Data Architect with insight into ML predictive models.
 - Finance 
+1. Over-run on Data Analytics and Modeling free training hours. 
 - Data Security 
+1. Limitations on processing some data outside of Country Borders
 
 
 ## Benefits of the project
