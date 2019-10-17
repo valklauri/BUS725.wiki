@@ -16,6 +16,7 @@ App project was conceived to accomplish the following project objectives:
 ## Risks identified
 Risks are identified in three domains: 
 - Delivery 
+--Delay on project start due to  not having all required raw data available
 - Finance 
 - Data Security 
 
