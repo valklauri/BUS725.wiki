@@ -8,6 +8,10 @@ We can justify it in the way that if you're a PR agency and you're working on so
 
 
 ## Objectives and constraints of the project
+App project was conceived to accomplish the following project objectives:
+- Predict authenticity of tweets from latest 3200 tweets by @IlvesToomas, @realDonaldTrump, @BarackObama.
+- Converting results into Executable marketing/PR App as a business product
+
 ## Who the main stakeholders are
 ## Risks identified
 ## Benefits of the project
