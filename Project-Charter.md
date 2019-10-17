@@ -14,7 +14,10 @@ App project was conceived to accomplish the following project objectives:
 
 ## Who the main stakeholders are
 ## Risks identified
-
+Risks are identified in three domains: 
+- Delivery 
+- Finance 
+- Data Security 
 
 
 ## Benefits of the project
